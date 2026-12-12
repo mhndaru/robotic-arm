@@ -1,6 +1,5 @@
-## Daftar File `.STL` Siap Cetak — Versi 2 (Dudukan Kamera di Atas Pangkal Capit)
+## Daftar File `.STL` ready to ptint
 
-> **Catatan:** File `00_PREVIEW_ROBOT_V2_LENGKAP.stl` hanya untuk dilihat utuh di `https://3dviewer.net` — **JANGAN** dikirim ke tukang cetak 3D. Kirimkan **12 file satuan** di bawah ini:
 
 | File STL | Cetak | Fungsi & Komponen | Ukuran Fisik (`mm`) | Berat PLA+ |
 |---|---:|---|---|---:|
