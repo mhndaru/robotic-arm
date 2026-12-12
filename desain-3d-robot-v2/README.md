@@ -1,22 +1,4 @@
-# Desain 3D Versi 2 — Gaya Lengan Industri (Sendi Drum Bulat + Wrist Roll)
 
-Folder ini adalah **Versi 2** yang mengikuti bentuk anatomi lengan industri pada `robotic-arm-structure-parts-joints-anatomy-02-diagram.jpg` (**tanpa menghapus atau mengubah Versi 1** di `~/desain-3d-robot/`).
-
-### Keunggulan Versi 2 Dibanding Versi 1:
-1. **Kepala Sendi Berbentuk Drum Silinder Bulat (`Ø52–54 mm` & `Ø38–40 mm`):**  
-   Atap garpu setiap lengan dibuat melengkung konsentris mengelilingi drum bulat di bawahnya—**tidak ada sudut kotak yang mentok**, sehingga Bahu, Siku, dan Pergelangan bebas mengayun hampir **180° penuh**!
-2. **Kotak Base Persegi Industri (`136 × 136 mm` + flensa baut sudut):**  
-   Ruang dalam muat untuk **ESP32 + PCA9685 + kabel daya**, dilengkapi **1 lubang jendela kabel belakang (`36 × 20 mm`)** dan **dek datar webcam USB** yang menyatu di ekor belakang.
-3. **Mendukung 6 Servo (*Wrist Roll* Pemutar Capit 180°) SEKALIGUS 5 Servo:**  
-   - **Mode 6 Servo (seperti foto baru):** Pasang 1× `MG90S` di dalam `B06_Wrist_Pitch_dan_Rumah_Roll.stl` → capit bisa **berputar memelintir 180°** menyesuaikan kemiringan posisi kotak di meja!
-   - **Mode 5 Servo (lebih hemat):** Tidak perlu beli servo ke-6, cukup pasang 2 baut `M3` pada lubang pengunci samping `B06 ↔ B07` agar capit terkunci lurus.
-
----
-
-## 1. File Preview Bentuk Utuh (Buka di `https://3dviewer.net`)
-- **`00_PREVIEW_ROBOT_V2_LENGKAP.stl`** *(Khusus dilihat & diputar 360° — JANGAN kirim file `00_PREVIEW...` ke tukang cetak!)*
-
----
 
 ## 2. Daftar File `.STL` Siap Cetak (Semua Muat Printer Standar `220 × 220 mm`)
 
